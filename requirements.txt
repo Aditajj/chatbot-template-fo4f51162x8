@@ -1,2 +1,6 @@
 streamlit
 openai
+plotly
+streamlit-extras
+pandas
+numpy
